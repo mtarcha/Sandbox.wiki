@@ -1,4 +1,4 @@
-Algorithm library - Int128 (operator override)
++ Algorithm library - Int128 (operator override)
 
 Roman calculator (operator override, interpreter, string performance)
 
